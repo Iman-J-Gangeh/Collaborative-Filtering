@@ -5,9 +5,9 @@ Team members:
 - Chloe Olivas
 
 Files:
-- cf.py: shared parser, collaborative filtering methods, and evaluation code
+- cf.py: collaborative filtering methods, evaluation 
 - EvaluateCFRandom.py: random sampling evaluator
-- EvaluateCFList.py: user-specified list evaluator
+- EvaluateCFList.py: user list evaluator
 
 How to run:
 
@@ -23,18 +23,8 @@ python EvaluateCFList.py 4 SimpleTest.csv
 Implemented methods:
 
 1) mean utility user based 
-
 2)  weighted sum cosine
-
 3) weighted sum pearson
-
 4) adjusted weighted sum pearson
-
 5) weighted KNN cosine
 
-Output:
-For each valid test case, the programs print:
-userID,itemID,Actual_Rating,Predicted_Rating,Delta_Rating
-
-The programs also print MAE, a confusion matrix, precision, recall, F1, and overall accuracy.
-The recommendation rule is predicted rating >= 5, and the ground truth rule is actual rating >= 5.
